@@ -1,0 +1,231 @@
+<?php
+
+    /**
+     * Template Name: Musala Home Page
+     */
+
+?>
+
+<?php get_header(); ?>
+
+    <section class="hero">
+      <!-- Swiper -->
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <img src="<?= get_theme_file_uri('/img/hero-1.png') ?>" alt="img slide" />
+            <div class="text-hero">
+              <h2>MUSHALLA AR-RAHMAN</h2>
+              <h6>
+                Ladang Kaladi Rt. 04 Rw. 06 Kel. Sungai Sapih Kec. Kuranji Kota
+                Padang
+              </h6>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <img src="<?= get_theme_file_uri('/img/pembangunan.jpg') ?>" alt="img slide" />
+            <div class="text-hero">
+              <h2>MUSHALLA AR-RAHMAN</h2>
+              <h6>
+                Ladang Kaladi Rt. 04 Rw. 06 Kel. Sungai Sapih Kec. Kuranji Kota
+                Padang
+              </h6>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <img src="<?= get_theme_file_uri('/img/wirid.png') ?>" alt="img slide" />
+            <div class="text-hero">
+              <h2>MUSHALLA AR-RAHMAN</h2>
+              <h6>
+                Ladang Kaladi Rt. 04 Rw. 06 Kel. Sungai Sapih Kec. Kuranji Kota
+                Padang
+              </h6>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </section>
+
+    <section class="hero-hadits">
+      <img src="<?= get_theme_file_uri('/img/quote-left.svg') ?>" alt="quote" class="quote-left" />
+      <p>
+        Barangsiapa membangun masjid karena Allah, meski seukuran lubang tempat
+        burung qatha bertelur, maka Allah membangun untuknya rumah di surga” (HR
+        Ahmad dan Ibnu Abi Syaibah)
+      </p>
+      <img src="<?= get_theme_file_uri('/img/quote-right.svg') ?>" alt="quote" class="quote-right" />
+    </section>
+
+    <!-- Welcome section -->
+    <section class="welcome-section">
+      <div class="welcome-section__left">
+        <img src="<?= get_theme_file_uri('/img/assalamualaikum.svg') ?>" alt="assalamualaikum">
+        <article>
+          <p>Selamat Datang di website resmi Mushalla Ar-Rahman Ladang Kaladi.</p>
+          <p>Di website ini Bapak/Ibu dapat melihat kegiatan-kegiatan kami dan juga bisa menyalurkan infak/Sadaqah terbaik
+          Bapak/Ibu.</p>
+        </article>
+        <button class="btn-black show-popup-infak">KIRIM INFAK</button>
+      </div>
+      <div class="welcome-section__right">
+        <img src="<?= get_theme_file_uri('/img/pengurus.png') ?>" alt="pengurus">
+      </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="video-section">
+      <div class="outer-video">
+        <div class="wrapper-video">
+        <iframe width="1180" height="664" src="https://www.youtube.com/embed/T-IgpP1pK0w" title="YouTube video player"
+          frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Infak Section -->
+    <section class="infak-sec">
+      <div class="wrapper-infak-section">
+        <div class="infak-section-left">
+          <h2><span class="small-text">Siapa bilang</span> <span class="text-green">harta</span> tak
+          dibawa <span class="text-red">mati</span> ???</h2>
+          <h3>Bisa kok, Sedekahin...!!!</h3>
+          <article>
+            <p>
+              “Apabila manusia itu meninggal dunia maka terputuslah segala amalnya kecuali tiga: yaitu sedekah jariyah, ilmu yang
+              bermanfaat atau anak sholeh yang mendoakan kepadanya.”
+            </p>
+            <p>
+              (HR Muslim)
+            </p>
+          </article>
+          <button class="cta-infak show-popup-infak">INFAK NOW</button>
+          
+        </div>
+        <div class="infak-section-right">
+            <img src="<?= get_theme_file_uri('/img/img-infak-1.png') ?>" alt="infak">
+            <img src="<?= get_theme_file_uri('/img/img-infak-2.png') ?>" alt="infak">
+        </div>
+
+      </div>
+
+    </section>
+
+	<!-- Kegiatan terbaru -->
+	<section class="kegiatan-terbaru-sec">
+		<h2 class="title-section">KEGIATAN TERBARU</h2>
+		<!-- Swiper -->
+		<div class="outer-swiper-kegiatan">
+			<div class="swiper-button-next d-desktop"></div>
+			<div class="swiper-button-prev d-desktop"></div>
+			<div class="swiper swiper-kegiatan">
+				<div class="swiper-pagination d-mobile"></div>
+				<div class="swiper-wrapper">
+					<!-- Item kegiatan -->
+					<div class="swiper-slide">
+						<div class="img-kegiatan">
+							<img src="<?= get_theme_file_uri('/img/masjid.jpg') ?>" alt="masjid" class="w-full">
+						</div>
+						<div class="description">
+							<h3>Goro Bersama Murid TPA/TPQ
+							Mushalla Ar-Rahman</h3>
+							<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus vitae libero ultricies, aliquam ...</p>						
+						</div>
+						<div class="button-kegiatan">
+							<a href="#" class="btn-green">LEBIH DETAIL</a>
+						</div>
+					</div>
+					<!-- Item kegiatan -->
+					<div class="swiper-slide">
+						<div class="img-kegiatan">
+							<img src="<?= get_theme_file_uri('/img/masjid.jpg') ?>" alt="masjid" class="w-full">
+						</div>
+						<div class="description">
+							<h3>Goro Bersama Murid TPA/TPQ
+								Mushalla Ar-Rahman</h3>
+							<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus vitae libero ultricies, aliquam ...</p>
+						</div>
+						<div class="button-kegiatan">
+							<a href="#" class="btn-green">LEBIH DETAIL</a>
+						</div>
+					</div>
+					<!-- Item kegiatan -->
+					<div class="swiper-slide">
+						<div class="img-kegiatan">
+							<img src="<?= get_theme_file_uri('/img/masjid.jpg') ?>" alt="masjid" class="w-full">
+						</div>
+						<div class="description">
+							<h3>Goro Bersama Murid TPA/TPQ
+								Mushalla Ar-Rahman</h3>
+							<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus vitae libero ultricies, aliquam ...</p>
+						</div>
+						<div class="button-kegiatan">
+							<a href="#" class="btn-green">LEBIH DETAIL</a>
+						</div>
+					</div>
+					<!-- Item kegiatan -->
+					<div class="swiper-slide">
+						<div class="img-kegiatan">
+							<img src="<?= get_theme_file_uri('/img/masjid.jpg') ?>" alt="masjid" class="w-full">
+						</div>
+						<div class="description">
+							<h3>Goro Bersama Murid TPA/TPQ
+								Mushalla Ar-Rahman</h3>
+							<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus vitae libero ultricies, aliquam ...</p>
+						</div>
+						<div class="button-kegiatan">
+							<a href="#" class="btn-green">LEBIH DETAIL</a>
+						</div>
+					</div>
+					<!-- Item kegiatan -->
+					<div class="swiper-slide">
+						<div class="img-kegiatan">
+							<img src="<?= get_theme_file_uri('/img/masjid.jpg') ?>" alt="masjid" class="w-full">
+						</div>
+						<div class="description">
+							<h3>Goro Bersama Murid TPA/TPQ
+								Mushalla Ar-Rahman</h3>
+							<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus vitae libero ultricies, aliquam ...</p>
+						</div>
+						<div class="button-kegiatan">
+							<a href="#" class="btn-green">LEBIH DETAIL</a>
+						</div>
+					</div>
+					
+								
+				</div>
+			</div>
+
+		</div>
+		
+		
+	</section>
+
+
+    <!-- Popup Kirim Infak -->
+    <div class="wrapper-popup">
+      <div class="backdrop"></div>
+      <div class="content-popup">
+        <svg xmlns="http://www.w3.org/2000/svg" class="close-popup h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="#000"
+          stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round"
+            d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+        <div class="content-popup__left">
+          <p>Nama Bank</p>
+          <p>No. Rekening</p>
+          <p>Atas Nama</p>
+        </div>
+        <div class="content-popup__right">
+          <p>: Bank BCA</p>
+          <p>: 1234567 8725</p>
+          <p>: Mushalla Ar-Rahman</p>
+        </div>
+      </div>
+    </div>
+
+
+<?php get_footer(); ?>
